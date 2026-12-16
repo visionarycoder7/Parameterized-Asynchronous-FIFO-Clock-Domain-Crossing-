@@ -1,0 +1,43 @@
+[*]
+[*] GTKWave Analyzer v4.0.0-prealpha (e40ba79) (w)1999-2022 BSI
+[*] Wed Dec 16 20:29:17 2026
+[*]
+[dumpfile] "C:\Users\SOHAN\aync_fifo_cdc\async_fifo.vcd"
+[dumpfile_mtime] "Wed Dec 16 20:08:04 2026"
+[dumpfile_size] 24555
+[savefile] "C:\Users\SOHAN\aync_fifo_cdc\gtkwave\WAVEFORM.gtkw"
+[timestart] 0
+[size] 1920 983
+[pos] -155 -152
+*-14.522049 6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[sst_width] 280
+[signals_width] 130
+[sst_expanded] 1
+[sst_vpaned_height] 281
+@420
+async_fifo_tb.ADDR_WIDTH
+async_fifo_tb.DATA_WIDTH
+async_fifo_tb.errors
+async_fifo_tb.i
+@28
+async_fifo_tb.rclk
+@420
+async_fifo_tb.rd_cnt
+@22
+async_fifo_tb.rdata[7:0]
+@28
+async_fifo_tb.rempty
+async_fifo_tb.rinc
+async_fifo_tb.rrst_n
+async_fifo_tb.wclk
+@22
+async_fifo_tb.wdata[7:0]
+@28
+async_fifo_tb.wfull
+async_fifo_tb.winc
+@420
+async_fifo_tb.wr_cnt
+@28
+async_fifo_tb.wrst_n
+[pattern_trace] 1
+[pattern_trace] 0
